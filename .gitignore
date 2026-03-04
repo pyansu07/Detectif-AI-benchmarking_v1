@@ -1,0 +1,107 @@
+# ===============================
+# Node Modules
+# ===============================
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# ===============================
+# Build Output
+# ===============================
+dist/
+build/
+.out/
+.next/
+coverage/
+storybook-static/
+
+# ===============================
+# TypeScript
+# ===============================
+*.tsbuildinfo
+
+# ===============================
+# Environment Variables
+# ===============================
+.env
+.env.*
+!.env.example
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===============================
+# Runtime Data
+# ===============================
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.orig
+
+# ===============================
+# Cache / Temporary
+# ===============================
+.cache/
+.tmp/
+temp/
+.eslintcache
+.parcel-cache/
+
+# ===============================
+# Testing
+# ===============================
+jest-cache/
+coverage/
+.nyc_output/
+
+# ===============================
+# Docker
+# ===============================
+.dockerignore
+docker-compose.override.yml
+
+# ===============================
+# Production / Deployment
+# ===============================
+.vercel/
+.netlify/
+.aws/
+.firebase/
+
+# ===============================
+# Misc
+# ===============================
+*.tgz
+*.bak
+*.backup
+*.zip

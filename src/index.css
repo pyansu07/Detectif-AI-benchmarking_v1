@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  /* Set Inter as the default sans font */
+  --font-sans: "Inter", sans-serif;
+  /* Set IBM Plex Sans Mono for all font-mono classes (numbers in our tables) */
+  --font-mono: "IBM Plex Sans Mono", monospace;
+
+  /* Optional: You can define brand colors here to use classes like bg-brand-navy */
+  --color-brand-navy: #21519f;
+  --color-brand-teal: #04b0c1;
+}
+
+body {
+  @apply text-gray-800 bg-white;
+}
